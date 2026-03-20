@@ -1,0 +1,248 @@
+{
+  "settings": {
+    "storeName": "Vesta Electro",
+    "heroTitle": "Կենցաղային տեխնիկա և էլեկտրոնիկա՝ Vesta.am ոճով",
+    "heroSubtitle": "Կապույտ-սպիտակ մաքուր գունային գամմա, արագ կատալոգ, հատուկ առաջարկներ և պրոֆեսիոնալ admin panel.",
+    "phone": "+374 60 70 70 70",
+    "email": "info@vestaelectro.local",
+    "address": "Երևան, Դեմո հասցե 12",
+    "deliveryText": "Արագ առաքում ամբողջ Հայաստանում",
+    "accentText": "Ապառիկ • Զեղչեր • Պաշտոնական երաշխիք",
+    "telegramBotToken": "",
+    "telegramChatId": "",
+    "promoLabelOne": "Շաբաթվա առաջարկ",
+    "promoTitleOne": "TV • Phone • Air Conditioner",
+    "promoLabelTwo": "Պաշտոնական վաճառք",
+    "promoTitleTwo": "Ապառիկ • Երաշխիք • Առաքում",
+    "promoLabelThree": "Օնլայն պատվեր",
+    "promoTitleThree": "Telegram պատվերներ • Արագ սպասարկում",
+    "promoBottomText": "Պաշտոնական երաշխիք • Ապառիկ • Արագ սպասարկում",
+    "heroBgImage": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1600&q=80",
+    "heroPrimaryColor": "#0e4fa8",
+    "heroSecondaryColor": "#7cc7ff",
+    "promoImage1": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80",
+    "promoImage2": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80",
+    "promoImage3": "https://images.unsplash.com/photo-1586208958839-06c17cacdf08?auto=format&fit=crop&w=900&q=80",
+    "promoBg1": "#e8f2ff",
+    "promoBg2": "#eef7ff",
+    "promoBg3": "#edf6ff",
+    "promoText1": "#0d2340",
+    "promoText2": "#0d2340",
+    "promoText3": "#0d2340",
+    "topSalesTitle": "Թոփ վաճառք",
+    "topSalesSubtitle": "Ամենապահանջված ապրանքները առանձին հատվածում",
+    "topSalesBg": "#eaf3ff",
+    "featuredBg": "#ffffff"
+  },
+  "categories": [
+    {
+      "id": "cat-built-in",
+      "name": "Ներկառուցվող տեխնիկա",
+      "slug": "built-in-appliances",
+      "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cat-tv",
+      "name": "Հեռուստացույցներ",
+      "slug": "tv",
+      "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cat-ac",
+      "name": "Օդորակիչներ",
+      "slug": "air-conditioners",
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cat-phone",
+      "name": "Հեռախոսներ և աքսեսուարներ",
+      "slug": "phones",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cat-kitchen",
+      "name": "Մանր կենցաղային տեխնիկա",
+      "slug": "small-appliances",
+      "image": "https://images.unsplash.com/photo-1586208958839-06c17cacdf08?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "sub-built-gas-hob",
+      "categoryId": "cat-built-in",
+      "name": "Ներկառուցվող գազօջախ",
+      "slug": "built-in-gas-hob"
+    },
+    {
+      "id": "sub-built-dishwasher",
+      "categoryId": "cat-built-in",
+      "name": "Ներկառուցվող սպասք լվացնող մեքենա",
+      "slug": "built-in-dishwasher"
+    },
+    {
+      "id": "sub-built-oven",
+      "categoryId": "cat-built-in",
+      "name": "Ներկառուցվող ջեռոց",
+      "slug": "built-in-oven"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-built-1",
+      "name": "Bosch Built-in Gas Hob 60cm",
+      "slug": "bosch-built-in-gas-hob-60cm",
+      "categoryId": "cat-built-in",
+      "subcategoryId": "sub-built-gas-hob",
+      "brand": "Bosch",
+      "price": 189900,
+      "oldPrice": 219900,
+      "stock": 8,
+      "badge": "Նորույթ",
+      "description": "60 սմ լայնությամբ ներկառուցվող գազօջախ՝ անվտանգ բռնկմամբ, կայուն թուջե ցանցերով և ժամանակակից inox դիզայնով։",
+      "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "60 սմ",
+        "Auto ignition",
+        "Gas control"
+      ],
+      "topSale": true,
+      "sku": "SKU-1001",
+      "availability": "in_stock"
+    },
+    {
+      "id": "prod-built-2",
+      "name": "Electrolux Built-in Dishwasher 14 sets",
+      "slug": "electrolux-built-in-dishwasher-14-sets",
+      "categoryId": "cat-built-in",
+      "subcategoryId": "sub-built-dishwasher",
+      "brand": "Electrolux",
+      "price": 279900,
+      "oldPrice": 319900,
+      "stock": 4,
+      "badge": "Զեղչ",
+      "description": "Լուռ և արդյունավետ ներկառուցվող սպասք լվացնող մեքենա՝ 14 հավաքածու տարողությամբ և ջրախնայող ծրագրերով։",
+      "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "14 sets",
+        "Inverter motor",
+        "Quick wash"
+      ],
+      "topSale": true,
+      "sku": "SKU-1002",
+      "availability": "in_stock"
+    },
+    {
+      "id": "prod-1",
+      "name": "Samsung Crystal UHD 55\"",
+      "slug": "samsung-crystal-uhd-55",
+      "categoryId": "cat-tv",
+      "subcategoryId": "",
+      "brand": "Samsung",
+      "price": 249900,
+      "oldPrice": 289900,
+      "stock": 12,
+      "badge": "Թոփ վաճառք",
+      "description": "55 դյույմանոց 4K Smart TV՝ մաքուր գույներով և բարձր կոնտրաստով պատկերով։",
+      "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1510552776732-03e61cf4b144?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "4K UHD",
+        "Smart TV",
+        "Wi‑Fi"
+      ],
+      "topSale": false,
+      "sku": "SKU-1003",
+      "availability": "in_stock"
+    },
+    {
+      "id": "prod-2",
+      "name": "Gree Inverter Air 12000 BTU",
+      "slug": "gree-inverter-air-12000-btu",
+      "categoryId": "cat-ac",
+      "subcategoryId": "",
+      "brand": "Gree",
+      "price": 219900,
+      "oldPrice": 249900,
+      "stock": 7,
+      "badge": "Զեղչ",
+      "description": "Էներգախնայող inverter օդորակիչ՝ սառեցման և տաքացման ռեժիմներով։",
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1583225004798-5fbd3f5d6df5?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "Inverter",
+        "12000 BTU",
+        "Heat/Cool"
+      ],
+      "topSale": false,
+      "sku": "SKU-1004",
+      "availability": "in_stock"
+    },
+    {
+      "id": "prod-3",
+      "name": "iPhone 16 Pro 256GB",
+      "slug": "iphone-16-pro-256gb",
+      "categoryId": "cat-phone",
+      "subcategoryId": "",
+      "brand": "Apple",
+      "price": 569900,
+      "oldPrice": 599900,
+      "stock": 5,
+      "badge": "Նորույթ",
+      "description": "Պրեմիում սմարթֆոն՝ բարձրակարգ տեսախցիկով, տիտանե կորպուսով և արագ աշխատանքի համար։",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "256GB",
+        "Pro Camera",
+        "Titanium"
+      ],
+      "topSale": false,
+      "sku": "SKU-1005",
+      "availability": "in_stock"
+    },
+    {
+      "id": "prod-4",
+      "name": "Philips Air Fryer XL",
+      "slug": "philips-air-fryer-xl",
+      "categoryId": "cat-kitchen",
+      "subcategoryId": "",
+      "brand": "Philips",
+      "price": 89900,
+      "oldPrice": 109900,
+      "stock": 9,
+      "badge": "Հիթ",
+      "description": "Առանց ավելորդ յուղի պատրաստման air fryer՝ արագ ծրագրերով և մեծ տարողությամբ։",
+      "image": "https://images.unsplash.com/photo-1586208958839-06c17cacdf08?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1586208958839-06c17cacdf08?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "features": [
+        "XL basket",
+        "Rapid Air",
+        "Digital panel"
+      ],
+      "topSale": false,
+      "sku": "SKU-1006",
+      "availability": "in_stock"
+    }
+  ],
+  "orders": []
+}
